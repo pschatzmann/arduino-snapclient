@@ -68,7 +68,7 @@ public:
   int getStartDelay() {
     int delay = std::max(0, message_buffer_delay_ms - processing_lag);
     if (message_buffer_delay_ms - processing_lag < 0){
-      LOGE("The processing lag can not be bigger then %d", message_buffer_delay_ms);
+      LOGE("The processing lag can not be bigger than %d", message_buffer_delay_ms);
     }
     ESP_LOGD(TAG, "delay: %d", delay);
     return delay;
